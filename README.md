@@ -38,7 +38,7 @@ Also in the wild: [**nour-code**](https://github.com/Nour-yahyaoui/nour-code), [
 
 ## Published packages
 
-![actix-icons downloads](https://img.shields.io/npm/dt/actix-icons) ![env-sentry downloads](https://img.shields.io/pypi/dm/env-sentry) ![rusturbo downloads](https://img.shields.io/npm/dt/rusturbo) ![bidi-kit downloads](https://img.shields.io/npm/dt/bidi-kit)
+![env-sentry downloads](https://img.shields.io/pypi/dm/env-sentry) ![rusturbo downloads](https://img.shields.io/npm/dt/rusturbo) ![bidi-kit downloads](https://img.shields.io/npm/dt/bidi-kit)
 
 | Package | Install | What it does |
 | --- | --- | --- |
