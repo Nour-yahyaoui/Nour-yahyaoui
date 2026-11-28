@@ -31,3 +31,47 @@ I build web, desktop and tooling projects end to end: frontend, backend, databas
 | --- | --- | --- |
 | [**RustPad**](https://github.com/Nour-yahyaoui/rustpad) | Native desktop Word (`.docx`) and vector PDF studio. Single 4.96 MB executable, zero `crates.io` dependencies. | Rust, Win32/X11 |
 | [**AgencyOS**](https://github.com/Nour-yahyaoui/agencyos) | Multi-tenant platform for agencies: clients, Kanban delivery, scoped client portal, support, documents, Stripe billing. | Next.js, NestJS, PostgreSQL, Prisma |
+
+Also in the wild: [**nour-code**](https://github.com/Nour-yahyaoui/nour-code), [**Matjari**](https://github.com/Nour-yahyaoui/matjari-web), [**anarIDE**](https://github.com/the-golden-army/Anar-IDE), [**rusturbo**](https://www.npmjs.com/package/rusturbo), [**actix-icons**](https://crates.io/crates/actix-icons), [**pipsy**](https://crates.io/crates/pipsy), [**bidi-kit**](https://www.npmjs.com/package/bidi-kit) …
+
+---
+
+## Published packages
+
+![actix-icons downloads](https://img.shields.io/npm/dt/actix-icons) ![env-sentry downloads](https://img.shields.io/pypi/dm/env-sentry) ![rusturbo downloads](https://img.shields.io/npm/dt/rusturbo) ![bidi-kit downloads](https://img.shields.io/npm/dt/bidi-kit)
+
+| Package | Install | What it does |
+| --- | --- | --- |
+| [**actix-icons**](https://crates.io/crates/actix-icons) | `cargo add actix-icons` · `npm i actix-icons` | 2,144 consistent SVG icons compiled into your program: zero-dependency, `no_std` Rust crate plus a JS/TS package, with CDN-ready SVGs and a searchable gallery. |
+| [**pipsy**](https://crates.io/crates/pipsy) | `cargo add pipsy` · `npm i @nour-yahyaouii/pipsy` · `pip install pipsy-py` | 42 big, friendly animated SVG illustrations for web apps — characters, app states and math visualizations — compiled into your program: zero-dependency, `no_std` Rust crate plus JS/TS and Python packages (Flask/Django ready), with a searchable gallery. |
+| [**env-sentry**](https://pypi.org/project/env-sentry/) | `pip install env-sentry` | Zero-dependency CLI that catches `.env` drift, leaked secrets and missing `.gitignore` entries. |
+| [**rusturbo**](https://www.npmjs.com/package/rusturbo) | `npm i -g rusturbo` | Rust compilation accelerator: reuses build artifacts, drives `mold`/`lld` + `sccache`, benchmarks real builds. |
+| [**bidi-kit**](https://www.npmjs.com/package/bidi-kit) | `npm i bidi-kit` | Zero-dependency toolkit for mixing Arabic/RTL and Latin/LTR text cleanly in TypeScript/JS. |
+
+---
+
+## Tech stack
+
+**Languages:** Rust · TypeScript · JavaScript · Python
+
+**Frontend:** React · Next.js · Tailwind CSS · React Native (Expo) · dioxus
+
+**Backend:** Actix Web · NestJS · Node.js · FastAPI · REST · WebSocket
+
+**Data:** PostgreSQL · Prisma · Neon · Redis
+
+**Tools:** Git · Vercel · Render · Ollama · docker
+
+---
+
+## Stats
+
+<p align="center">
+  <img height="170" src="https://github.com/Nour-yahyaoui/Nour-yahyaoui/raw/main/.github/assets/top-langs.svg" alt="Most used languages" />
+</p>
+
+---
+
+<p align="center">
+  Let's build something. <a href="https://nour-yahyaoui.vercel.app">Get in touch →</a>
+</p>
