@@ -4,11 +4,17 @@
   Full-stack developer from Tunisia · crates.io · npm · PyPI package developer
   <br/>
   3 years of freelance and client work · Open to freelance and collaboration
+  <br/>
+  Tunisia (UTC+1) · Arabic / French / English · remote-friendly
 </p>
 
 <p align="center">
   <a href="https://nour-yahyaoui.vercel.app">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/nour-yahyaoui-86987b36b">LinkedIn</a>
+</p>
+
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/npm/@nour-yahyaouii/pipsy/illustrations/pip.svg" width="220" alt="Pip — the mascot of pipsy, my SVG illustration library" />
 </p>
 
 ---
@@ -23,18 +29,20 @@ I build web, desktop and tooling projects end to end: frontend, backend, databas
 
 ## Featured projects
 
-**+40 portfolio projects — these two are just the summary, and there's much more:**
+**[+40 portfolio projects](https://github.com/Nour-yahyaoui?tab=repositories) — these two are just the summary, and there's much more:**
 
 | Project | What it does | Stack |
 | --- | --- | --- |
 | [**RustPad**](https://github.com/Nour-yahyaoui/rustpad) | Native desktop Word (`.docx`) and vector PDF studio. Single 4.96 MB executable, zero `crates.io` dependencies. | Rust, Win32/X11 |
 | [**AgencyOS**](https://github.com/Nour-yahyaoui/agencyos) | Multi-tenant platform for agencies: clients, Kanban delivery, scoped client portal, support, documents, Stripe billing. | Next.js, NestJS, PostgreSQL, Prisma |
 
-Also in the wild: **nour-code**, **Matjari**, **anarIDE**, **rusturbo**, **actix-icons**, **pipsy**, **bidi-kit** …
+Also in the wild: [**nour-code**](https://github.com/Nour-yahyaoui/nour-code), [**Matjari**](https://github.com/Nour-yahyaoui/matjari-web), [**anarIDE**](https://github.com/the-golden-army/Anar-IDE), [**rusturbo**](https://www.npmjs.com/package/rusturbo), [**actix-icons**](https://crates.io/crates/actix-icons), [**pipsy**](https://crates.io/crates/pipsy), [**bidi-kit**](https://www.npmjs.com/package/bidi-kit) …
 
 ---
 
 ## Published packages
+
+![crates.io downloads](https://img.shields.io/crates/d/pipsy) ![npm downloads](https://img.shields.io/npm/dt/@nour-yahyaouii/pipsy) ![PyPI downloads](https://img.shields.io/pypi/dm/pipsy-py)
 
 | Package | Install | What it does |
 | --- | --- | --- |
@@ -69,5 +77,5 @@ Also in the wild: **nour-code**, **Matjari**, **anarIDE**, **rusturbo**, **actix
 ---
 
 <p align="center">
-  Let's build something. <a href="https://nour-yahyaoui.vercel.app">Get in touch →</a>
+  Let's build something. <a href="mailto:nour.yahyaoui.dev@gmail.com">Get in touch →</a>
 </p>
