@@ -10,7 +10,7 @@
       "blurb": "Native desktop Word and PDF studio written in pure Rust — zero crates.io dependencies, 4.96 MB single binary.",
       "language": "Rust",
       "stars": 7,
-      "updated": "2026-11-15"
+      "updated": "2026-11-29"
     },
     {
       "key": "vexos",
@@ -32,7 +32,7 @@
       "blurb": "Local AI coding agent — Qwen3 8B on Ollama behind FastAPI, with permission-checked access to files and shell.",
       "language": "Python",
       "stars": 4,
-      "updated": "2026-11-21"
+      "updated": "2026-11-28"
     },
     {
       "key": "matjari",
@@ -54,7 +54,7 @@
       "blurb": "Multi-tenant agency operations platform — clients, Kanban delivery, client portal, documents and Stripe billing.",
       "language": "TypeScript",
       "stars": 4,
-      "updated": "2026-11-23"
+      "updated": "2026-11-30"
     },
     {
       "key": "env-sentry",
