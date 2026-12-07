@@ -9,8 +9,8 @@
       "accent": "#DEA584",
       "blurb": "Native desktop Word and PDF studio written in pure Rust — zero crates.io dependencies, 4.96 MB single binary.",
       "language": "Rust",
-      "stars": 7,
-      "updated": "2026-11-29"
+      "stars": 8,
+      "updated": "2026-12-07"
     },
     {
       "key": "vexos",
@@ -43,7 +43,7 @@
       "blurb": "Full point-of-sale system for small and medium shops — sales, stock, orders, debts and employees.",
       "language": "JavaScript",
       "stars": 7,
-      "updated": "2026-10-21"
+      "updated": "2026-12-01"
     },
     {
       "key": "agencyos",
@@ -54,7 +54,7 @@
       "blurb": "Multi-tenant agency operations platform — clients, Kanban delivery, client portal, documents and Stripe billing.",
       "language": "TypeScript",
       "stars": 4,
-      "updated": "2026-11-30"
+      "updated": "2026-12-07"
     },
     {
       "key": "env-sentry",
