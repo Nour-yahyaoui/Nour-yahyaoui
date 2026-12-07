@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Nour-Yahyaoui's GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 286, Total Commits  (2026) : 19281, Total PRs: 235, Total Issues: 1569, Contributed to (last year): 16</desc>
+        <desc id="descId">Total Stars Earned: 299, Total Commits  (2026) : 19333, Total PRs: 264, Total Issues: 2046, Contributed to (last year): 19</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 15.06834968431536;
+        stroke-dashoffset: 13.803261545431287;
       }
     }
   
@@ -162,7 +162,7 @@
         x="219.01"
         y="12.5"
         data-testid="stars"
-      >286</text>
+      >299</text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms" transform="translate(25, 0)">
@@ -192,7 +192,7 @@
         x="219.01"
         y="12.5"
         data-testid="prs"
-      >235</text>
+      >264</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
@@ -207,7 +207,7 @@
         x="219.01"
         y="12.5"
         data-testid="issues"
-      >1.6k</text>
+      >2k</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
@@ -222,7 +222,7 @@
         x="219.01"
         y="12.5"
         data-testid="contribs"
-      >16</text>
+      >19</text>
     </g>
   </g>
     </svg>
