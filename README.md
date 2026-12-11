@@ -10,7 +10,8 @@
 
 <p align="center">
   <a href="https://nour-yahyaoui.vercel.app">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/nour-yahyaoui-86987b36b">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/nour-yahyaoui-86987b36b">LinkedIn</a> ·
+  <a href="https://codeberg.org/nour-yahyaoui">codeberg </a>
 </p>
 
 ---
