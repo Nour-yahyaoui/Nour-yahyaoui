@@ -1,9 +1,9 @@
-<h1 align="center">Nour Yahyaoui</h1>
+<h1 align="center">Nour Yahyaoui - 19 </h1>
 
 <p align="center">
   Full-stack developer from Tunisia · crates.io · npm · PyPI package developer
   <br/>
-  3 years of freelance and client work · Open to freelance and collaboration
+  3 years of freelance and client work · Open to freelance and collaboration.
   <br/>
   Tunisia (UTC+1) · Arabic / French / English · remote-friendly
 </p>
