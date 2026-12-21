@@ -31,7 +31,7 @@
       "accent": "#3776AB",
       "blurb": "Local AI coding agent — Qwen3 8B on Ollama behind FastAPI, with permission-checked access to files and shell.",
       "language": "Python",
-      "stars": 4,
+      "stars": 5,
       "updated": "2026-11-28"
     },
     {
