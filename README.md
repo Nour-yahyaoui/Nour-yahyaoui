@@ -24,6 +24,16 @@ I build web, desktop and tooling projects end to end: frontend, backend, databas
 
 ---
 
+## Main project: Monco
+
+**I'm the founder of monco.** Monco is a production-grade AI tutor for Tunisian students preparing for the Baccalauréat (4ème Sciences de l'Informatique). It is live at [monco.vercel.app](https://monco.vercel.app), with the product landing page at [the-monco.vercel.app](https://the-monco.vercel.app), and its source is available at [github.com/Nour-yahyaoui/monco](https://github.com/Nour-yahyaoui/monco).
+
+Monco is designed to help students follow the method, check their work, and understand why a solution works—not just return an answer. Chat, Study, and Max bring conversational follow-ups, exam-focused and subject-aware explanations, deeper reasoning, streamed SSE responses, saved conversations, feedback, usage visibility, and image attachments into one workspace.
+
+It uses curriculum-aware subject guides and PostgreSQL full-text retrieval over curated chunks. The app is built with Next.js, React, TypeScript, Vercel, Neon PostgreSQL, Google OAuth, and Groq/Arena-compatible providers. Monco is still being hardened and improved; model explanations should always be verified against the exercise and official materials.
+
+---
+
 ## Featured projects
 
 **[+40 portfolio projects](https://github.com/Nour-yahyaoui?tab=repositories) — these two are just the summary, and there's much more:**
